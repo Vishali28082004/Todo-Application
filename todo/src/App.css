@@ -1,0 +1,78 @@
+* {
+    font-family: cursive;
+}
+
+body {
+    background-color: rgb(248, 248, 248);
+}
+
+.title-box {
+    width: 60%;
+    height: 40px;
+}
+
+.task-input {
+    height: 100%;
+    width: 70%;
+    font-size: 16px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    border: 1px solid rgb(199, 198, 198);
+    border-radius: 6px;
+
+}
+
+.add-btn {
+    width: 20%;
+    height: 100%;
+    border-radius: 4px;
+    border: 1px solid rgb(199, 198, 198);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.todo-cards {
+    /* width: 60%; */
+    padding: 12px;
+
+}
+
+.todo-card {
+    border-bottom: 1px solid rgb(220, 213, 213);
+    box-shadow: rgba(149, 157, 165, 0.05) 0px 8px 20px;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4px;
+}
+
+.title-name {
+    font-size: 18px;
+    color: rgb(63, 60, 60);
+}
+.btns{
+    display: flex;
+       
+}
+ .update-btn{
+    padding: 6px 12px;
+    border:none;
+    border-radius: 6px;
+    margin: 8px 12px;
+    cursor: pointer;
+    background-color: rgb(56, 71, 205);
+    color: white;
+    font-size: 14px;
+ }
+
+ .del-btn{
+      padding: 6px 12px;
+    border:none;
+    border-radius: 6px;
+    margin: 8px 12px;
+    cursor: pointer;
+    background-color: rgb(255, 42, 42);
+    color: white;
+     font-size: 14px;
+ }
